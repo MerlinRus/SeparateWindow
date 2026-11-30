@@ -1,4 +1,4 @@
-# Chrome Web Store listing — Separate Window 1.4.0
+# Chrome Web Store listing — Separate Window
 
 Publisher: **Mycelium**. Support: **qobuz43@gmail.com**.
 Category: Productivity. Default language: Russian. Additional locale: English.
@@ -9,41 +9,29 @@ Separate Window
 
 ## Short description
 
-Open videos, widgets and other page elements in a separate window. No reloads, ads or page clutter.
+Open videos, charts, and widgets in a separate window. Keep videos on top with picture-in-picture (PiP).
 
 ## Detailed description
 
-Separate Window opens a selected part of a web page in its own window. Use it for videos, widgets, games, tables and other interactive page elements.
+Separate Window opens a selected part of a website in its own window. Put a video player next to a document, pop out a chart from a dashboard, or keep a timer, table, or browser game handy. The page keeps running when you move it to a separate window.
 
-Click the extension icon, choose “Select a page element” and point at the desired area. Scroll to expand or reduce the selection; click to open it. Press Esc to cancel.
+In the extension menu, click “Select a page element”, then point at the part you want and click it. Scroll to change the selection size or press Esc to cancel. To start quickly, press Alt+Shift+S if it is assigned, or use the browser’s context menu.
 
-Features:
-- Move the current tab into a popup without reloading the page.
-- Show only the selected element; temporarily hide surrounding page decoration.
-- Translucent controls appear over the content when you hover over their area.
-- The semi-transparent “Open in a separate window” button appears only when you hover over a saved element, keeping the page visible underneath.
-- Use the site's playback controls, timeline and quality settings in the separate window. Choose “Video only” to hide panels on compatible players, then “Show player” to restore them without reloading.
-- “Always on top” opens videos from nested players in Chrome picture-in-picture. To keep a widget or another block in view, share the current tab for a live preview. Interact with the block in its original window.
-- Return the live page to a regular tab with “Back to tab”.
-- Recover the page as a regular tab after closing the popup with its native close button.
-- Remember window size and position for individual pages.
-- Zoom, rotation and full-screen mode.
-- Save the visible part of an element as a PNG screenshot.
-- Create bookmarks in “Separate windows” and links that reopen the selected element.
-- Alt+Shift+S shortcut and a native context-menu command.
-- Choose Russian, English or your browser language in the extension menu. The preference is saved and applies to existing windows without reloading video.
+What you can do in a separate window
 
-The extension runs locally, with no registration, ads, analytics or data sent to the developer. Element selections and window geometry are stored in the browser. Chrome itself may sync created bookmarks when browser sync is enabled.
+- Watch with only the player in view. Use the timeline and quality controls on compatible players. “Video only” hides the player panels, and “Show player” brings them back.
+- Keep video on top. “Always on top” puts compatible video in a floating picture-in-picture (PiP) window. For other elements, Chrome can show a live preview after you allow tab sharing. Use the element in its original window.
+- Automatic picture-in-picture. On the site you want, enable “Keep video on top” in the extension menu. When you switch tabs, Chrome can open the playing video in a floating window if it allows automatic PiP for that site.
+- Zoom, rotate, go fullscreen, or save the window size and position for that page.
+- Save a PNG screenshot, bookmark the selection, or copy a link that opens it again.
 
-Limitations:
-- Native close recovers the page by reloading it. Use “Back to tab” to keep the live page without reloading.
-- Only video floats above other applications in a separate PiP window with Chrome controls. Site controls and subtitles may not appear; some players block PiP. The regular popup containing an arbitrary element is not pinned.
-- Embedded iframes are selected as a whole. Compatibility with every website or DRM player is not guaranteed.
-- Chrome internal pages and the Chrome Web Store restrict extension access.
+Move the pointer to the top-right corner of the separate window to see its controls. “Back to tab” restores the page without reloading. The window’s close button restores the page in a regular tab with a reload.
 
-This is an independent implementation, unaffiliated with the author of Separate Window 0.9.5. It does not use that extension's original package or artwork.
+The extension menu is available in English and Russian and includes an interactive tutorial with a video, a chart, and Minesweeper. Settings stay in your browser. The extension requires no account and doesn’t send page data to the developer. Bookmark sync follows your Chrome settings.
 
-Support: qobuz43@gmail.com.
+PiP and player controls depend on the site and Chrome. Embedded frames are selected as a whole. Chrome internal pages and the Chrome Web Store restrict extension access.
+
+Support — qobuz43@gmail.com.
 
 ## Single purpose
 
